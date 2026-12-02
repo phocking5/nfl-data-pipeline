@@ -790,9 +790,7 @@ season,week,team,player_id,player_name,position,report_primary_injury,report_sta
 2026,11,JAX,00-0038596,Antonio Johnson,S,,,Limited Participation in Practice
 2026,11,JAX,00-0040209,Jalen McLeod,LB,,,Limited Participation in Practice
 2026,11,JAX,00-0040238,LeQuint Allen Jr.,RB,,,Limited Participation in Practice
-2026,11,KC,00-0030506,Travis Kelce,TE,,,Full Participation in Practice
 2026,11,KC,00-0036380,Alohi Gilman,S,,,Full Participation in Practice
-2026,11,KC,00-0036621,Nick Bolton,LB,,,Full Participation in Practice
 2026,11,KC,00-0036945,Justin Fields,QB,,,Full Participation in Practice
 2026,11,KC,00-0040072,Jeffrey Bassa,LB,,,Full Participation in Practice
 2026,11,KC,00-0040959,Jaydn Ott,RB,,,Full Participation in Practice
@@ -1036,28 +1034,12 @@ season,week,team,player_id,player_name,position,report_primary_injury,report_sta
 2026,12,JAX,00-0040329,BJ Green II,DE,Forearm,Out,Full Participation in Practice
 2026,12,JAX,00-0040342,Danny Striggow,DE,,,Full Participation in Practice
 2026,12,JAX,00-0040719,Bhayshul Tuten,RB,Ankle,Out,Did Not Participate In Practice
-2026,12,KC,00-0033873,Patrick Mahomes,QB,,,Full Participation in Practice
-2026,12,KC,00-0036557,Jaylon Moore,T,Ankle,Out,Did Not Participate In Practice
-2026,12,KC,00-0036637,Noah Gray,TE,Rib,Questionable,Full Participation in Practice
-2026,12,KC,00-0036660,Trey Smith,G,,,Full Participation in Practice
-2026,12,KC,00-0038134,Kenneth Walker III,RB,Groin,Out,Did Not Participate In Practice
 2026,12,KC,00-0038489,Ben VanSumeren,FB,,,Did Not Participate In Practice
-2026,12,KC,00-0039067,Rashee Rice,WR,,,Full Participation in Practice
-2026,12,KC,00-0040748,Omarr Norman-Lott,DT,Knee,Out,Limited Participation in Practice
 2026,12,KC,00-0041543,Mansoor Delane,CB,,,Full Participation in Practice
-2026,12,KC,00-0041545,Peter Woods,DT,Neck,Questionable,Full Participation in Practice
-2026,12,LA,00-0026498,Matthew Stafford,QB,,,Full Participation in Practice
 2026,12,LA,00-0031388,Aaron Donald,DT,,,Full Participation in Practice
 2026,12,LA,00-0032228,Joe Cardona,LS,,,Full Participation in Practice
-2026,12,LA,00-0033110,Tyler Higbee,TE,,,Full Participation in Practice
-2026,12,LA,00-0033868,Myles Garrett,LB,,,Limited Participation in Practice
-2026,12,LA,00-0034114,Coleman Shelton,C,Hamstring,Out,Did Not Participate In Practice
-2026,12,LA,00-0036244,Colby Parkinson,TE,,,Full Participation in Practice
-2026,12,LA,00-0036349,Kam Curl,S,,,Limited Participation in Practice
 2026,12,LA,00-0037191,Trent McDuffie,CB,,,Full Participation in Practice
 2026,12,LA,00-0037587,Nate Landman,LB,,,Full Participation in Practice
-2026,12,LA,00-0037840,Kyren Williams,RB,,,Full Participation in Practice
-2026,12,LA,00-0039058,Steve Avila,G,Hamstring,Out,Did Not Participate In Practice
 2026,12,LA,00-0039074,Davis Allen,TE,,,Full Participation in Practice
 2026,12,LA,00-0039137,Byron Young,LB,,,Full Participation in Practice
 2026,12,LA,00-0039138,Kobie Turner,DT,,,Full Participation in Practice
@@ -1225,3 +1207,26 @@ season,week,team,player_id,player_name,position,report_primary_injury,report_sta
 2026,12,WAS,00-0039686,Colson Yankoff,TE,,,Full Participation in Practice
 2026,12,WAS,00-0039910,Jayden Daniels,QB,,,Full Participation in Practice
 2026,12,WAS,00-0041028,Sonny Styles,LB,,,Full Participation in Practice
+2026,13,KC,00-0030506,Travis Kelce,TE,,,Full Participation in Practice
+2026,13,KC,00-0033873,Patrick Mahomes,QB,,,Full Participation in Practice
+2026,13,KC,00-0036557,Jaylon Moore,T,,,Limited Participation in Practice
+2026,13,KC,00-0036621,Nick Bolton,LB,,,Full Participation in Practice
+2026,13,KC,00-0036637,Noah Gray,TE,,,Full Participation in Practice
+2026,13,KC,00-0036660,Trey Smith,G,,,Did Not Participate In Practice
+2026,13,KC,00-0036909,Khyiris Tonga,DT,,,Full Participation in Practice
+2026,13,KC,00-0037807,Joshua Ezeudu,G,,,Limited Participation in Practice
+2026,13,KC,00-0038134,Kenneth Walker III,RB,,,Full Participation in Practice
+2026,13,KC,00-0039067,Rashee Rice,WR,,,Full Participation in Practice
+2026,13,KC,00-0040646,Jalen Royals,WR,,,Did Not Participate In Practice
+2026,13,KC,00-0040748,Omarr Norman-Lott,DT,,,Limited Participation in Practice
+2026,13,KC,00-0041545,Peter Woods,DT,,,Limited Participation in Practice
+2026,13,LA,00-0026498,Matthew Stafford,QB,,,Full Participation in Practice
+2026,13,LA,00-0033110,Tyler Higbee,TE,,,Limited Participation in Practice
+2026,13,LA,00-0033868,Myles Garrett,LB,,,Limited Participation in Practice
+2026,13,LA,00-0034114,Coleman Shelton,C,,,Did Not Participate In Practice
+2026,13,LA,00-0036244,Colby Parkinson,TE,,,Full Participation in Practice
+2026,13,LA,00-0036349,Kam Curl,S,,,Limited Participation in Practice
+2026,13,LA,00-0037840,Kyren Williams,RB,,,Limited Participation in Practice
+2026,13,LA,00-0039058,Steve Avila,G,,,Full Participation in Practice
+2026,13,LA,00-0039749,Tyler Davis,DT,,,Full Participation in Practice
+2026,13,LA,00-0039776,Jaylen McCollough,S,,,Full Participation in Practice
