@@ -13385,3 +13385,72 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0041569,Gabe Jacas,LB,NE,BUF,2026,13,REG,2026_13_BUF_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,gabe jacas
 00-0041581,Brett Thorson,P,MIN,CAR,2026,13,REG,2026_13_CAR_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brett thorson
 ,,,KC,LA,2026,13,REG,2026_13_KC_LA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,
+00-0029604,Kirk Cousins,QB,MIN,NE,2026,14,REG,2026_14_MIN_NE,24,38,266,0,2,2,-1,0,0,0,0,0,4.54,kirk cousins
+00-0029606,Harrison Smith,FS,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,harrison smith
+00-0031054,DaQuan Jones,DE,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,daquan jones
+00-0031360,Kyle Van Noy,MLB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kyle van noy
+00-0033090,Hunter Henry,TE,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,6,3,43,0,7.3,hunter henry
+00-0033132,Kevin Byard,FS,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kevin byard
+00-0033293,Aaron Jones,RB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,10,34,0,4,3,33,0,9.7,aaron jones
+00-0033336,Eric Wilson,LB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,eric wilson
+00-0033555,Mack Hollins,WR,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,9,2,14,0,3.4,mack hollins
+00-0034720,Robert Spillane,LB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,robert spillane
+00-0034778,Carlton Davis III,CB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,carlton davis
+00-0034941,Mitch Wishnowsky,P,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,mitch wishnowsky
+00-0035229,T.J. Hockenson,TE,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,8,5,48,0,9.8,tj hockenson
+00-0035236,Byron Murphy,CB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,byron murphy
+00-0035276,Blake Cashman,LB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,blake cashman
+00-0035678,Dre'Mont Jones,LB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dremont jones
+00-0035795,James Pierre,CB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,james pierre
+00-0035891,Cody White,WR,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,1,0,0,0,0.0,cody white
+00-0036187,Reggie Gilliam,RB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,reggie gilliam
+00-0036322,Justin Jefferson,WR,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,14,7,83,0,15.3,justin jefferson
+00-0036347,Blake Brandel,C,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,blake brandel
+00-0036348,Josh Metellus,SAF,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,josh metellus
+00-0036425,DeeJay Dallas,RB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,1,1,12,0,2.2,deejay dallas
+00-0036483,Will Fries,G,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,will fries
+00-0036813,Christian Elliss,LB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,christian elliss
+00-0036875,Rhamondre Stevenson,RB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,13,34,0,5,4,1,0,7.5,rhamondre stevenson
+00-0036916,Milton Williams,DT,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,milton williams
+00-0037205,Brenden Schooler,SAF,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brenden schooler
+00-0037253,Marcus Jones,CB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,marcus jones
+00-0037301,Theo Jackson,DB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,theo jackson
+00-0037493,Mike Brown,SAF,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,mike brown
+00-0037525,Jordan Mason,RB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,12,38,1,1,1,2,0,11.0,jordan mason
+00-0037816,Romeo Doubs,WR,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,7,4,54,0,9.4,romeo doubs
+00-0038476,Tommy DeVito,QB,NE,MIN,2026,14,REG,2026_14_MIN_NE,16,33,163,0,2,3,3,0,0,0,0,0,2.82,tommy devito
+00-0038564,Cameron Latu,TE,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cameron latu
+00-0038578,Jay Ward,SAF,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jay ward
+00-0038621,DeMario Douglas,WR,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,4,3,51,0,8.1,demario douglas
+00-0038653,Cory Durden,DT,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cory durden
+00-0038778,Jalen Redmond,DL,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jalen redmond
+00-0038807,Ivan Pace Jr.,LB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ivan pace
+00-0038994,Jordan Addison,WR,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,1,0,0,5,4,60,0,10.0,jordan addison
+00-0039147,Christian Gonzalez,CB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,christian gonzalez
+00-0039289,Leonard Taylor III,DT,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,leonard taylor
+00-0039404,Will Reichard,K,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,will reichard
+00-0039421,Levi Drake Rodriguez,DL,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,levi drake rodriguez
+00-0039770,Charles Woods,CB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,charles woods
+00-0039924,Dallas Turner,LB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dallas turner
+00-0040154,Tai Felton,WR,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tai felton
+00-0040171,Joshua Farmer,DT,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,joshua farmer
+00-0040173,Tyrion Ingram-Dawkins,DT,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tyrion ingram dawkins
+00-0040200,Andy Borregales,K,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,andy borregales
+00-0040204,Jaylen Reed,SAF,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jaylen reed
+00-0040507,Zemaiah Vaughn,CB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zemaiah vaughn
+00-0040509,Ben Yurosek,TE,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,3,3,28,0,5.8,ben yurosek
+00-0040556,Corey Kiner,RB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,5,11,0,0,0,0,0,1.1,corey kiner
+00-0040563,Efton Chism III,WR,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,1,0,0,0,0.0,efton chism
+00-0040568,Lan Larison,RB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,2,6,0,0,0,0,0,0.6,lan larison
+00-0040574,Elijah Ponder,LB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,elijah ponder
+00-0040624,Elijah Williams,DE,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,elijah williams
+00-0040716,Craig Woodson,SAF,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,craig woodson
+00-0041046,Domonique Orange,DT,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,domonique orange
+00-0041083,Charles Demmings,CB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,charles demmings
+00-0041109,Namdi Obiazor,LB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,namdi obiazor
+00-0041354,Jacob Thomas,SAF,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jacob thomas
+00-0041455,Erick Hunter,LB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,erick hunter
+00-0041495,Jake Golday,LB,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jake golday
+00-0041569,Gabe Jacas,LB,NE,MIN,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,gabe jacas
+00-0041581,Brett Thorson,P,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brett thorson
+,,,MIN,NE,2026,14,REG,2026_14_MIN_NE,0,0,0,0,0,0,0,0,0,0,0,0,0.0,
