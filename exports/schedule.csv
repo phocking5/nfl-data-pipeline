@@ -222,39 +222,39 @@ game_id,season,game_type,week,gameday,gametime,away_team,home_team,away_score,ho
 2026_15_DAL_LA,2026,REG,15,2026-12-20,16:25,DAL,LA,23.0,30.0,4.5,51.5,dome,,SoFi Stadium
 2026_15_DEN_LV,2026,REG,15,2026-12-20,16:25,DEN,LV,31.0,30.0,-6.5,44.5,dome,,Allegiant Stadium
 2026_15_DET_MIN,2026,REG,15,2026-12-20,20:20,DET,MIN,27.0,24.0,3.5,47.5,dome,,U.S. Bank Stadium
-2026_15_NE_KC,2026,REG,15,2026-12-21,20:15,NE,KC,,,10.5,36.5,outdoors,grass,GEHA Field at Arrowhead Stadium
+2026_15_NE_KC,2026,REG,15,2026-12-21,20:15,NE,KC,23.0,20.0,10.5,36.5,outdoors,,GEHA Field at Arrowhead Stadium
 2026_16_HOU_PHI,2026,REG,16,2026-12-24,20:15,HOU,PHI,,,-7.0,36.5,outdoors,grass,Lincoln Financial Field
-2026_16_GB_CHI,2026,REG,16,2026-12-25,13:00,GB,CHI,,,3.5,49.5,outdoors,grass,Soldier Field
+2026_16_GB_CHI,2026,REG,16,2026-12-25,13:00,GB,CHI,,,3.5,48.5,outdoors,grass,Soldier Field
 2026_16_BUF_DEN,2026,REG,16,2026-12-25,16:30,BUF,DEN,,,-3.0,52.5,outdoors,grass,Empower Field at Mile High
 2026_16_LA_SEA,2026,REG,16,2026-12-25,20:15,LA,SEA,,,3.5,40.5,outdoors,fieldturf,Lumen Field
 2026_16_CIN_IND,2026,REG,16,2026-12-26,16:30,CIN,IND,,,-7.0,53.5,,fieldturf,Lucas Oil Stadium
-2026_16_WAS_MIN,2026,REG,16,2026-12-26,20:00,WAS,MIN,,,7.0,41.5,dome,sportturf,U.S. Bank Stadium
+2026_16_WAS_MIN,2026,REG,16,2026-12-26,20:00,WAS,MIN,,,7.0,42.5,dome,sportturf,U.S. Bank Stadium
 2026_16_TB_ATL,2026,REG,16,2026-12-27,13:00,TB,ATL,,,-3.0,42.5,,fieldturf,Mercedes-Benz Stadium
-2026_16_CLE_BAL,2026,REG,16,2026-12-27,13:00,CLE,BAL,,,2.5,40.5,outdoors,grass,M&T Bank Stadium
+2026_16_CLE_BAL,2026,REG,16,2026-12-27,13:00,CLE,BAL,,,3.0,40.5,outdoors,grass,M&T Bank Stadium
 2026_16_LAC_MIA,2026,REG,16,2026-12-27,13:00,LAC,MIA,,,-4.5,41.5,outdoors,grass,Hard Rock Stadium
 2026_16_ARI_NO,2026,REG,16,2026-12-27,13:00,ARI,NO,,,6.0,44.5,dome,sportturf,Caesars Superdome
-2026_16_NE_NYJ,2026,REG,16,2026-12-27,13:00,NE,NYJ,,,3.0,40.5,outdoors,fieldturf,MetLife Stadium
-2026_16_CAR_PIT,2026,REG,16,2026-12-27,13:00,CAR,PIT,,,-3.0,43.5,outdoors,grass,Acrisure Stadium
+2026_16_NE_NYJ,2026,REG,16,2026-12-27,13:00,NE,NYJ,,,2.5,40.5,outdoors,fieldturf,MetLife Stadium
+2026_16_CAR_PIT,2026,REG,16,2026-12-27,13:00,CAR,PIT,,,-3.0,42.5,outdoors,grass,Acrisure Stadium
 2026_16_TEN_LV,2026,REG,16,2026-12-27,16:05,TEN,LV,,,2.5,51.5,dome,grass,Allegiant Stadium
-2026_16_SF_KC,2026,REG,16,2026-12-27,16:25,SF,KC,,,-3.0,47.5,outdoors,grass,GEHA Field at Arrowhead Stadium
-2026_16_JAX_DAL,2026,REG,16,2026-12-27,20:20,JAX,DAL,,,-4.5,53.5,,matrixturf,AT&T Stadium
-2026_16_NYG_DET,2026,REG,16,2026-12-28,20:15,NYG,DET,,,6.0,49.5,dome,fieldturf,Ford Field
-2026_17_BAL_CIN,2026,REG,17,2026-12-31,20:15,BAL,CIN,,,,,outdoors,fieldturf,Paycor Stadium
-2026_17_NO_ATL,2026,REG,17,2027-01-03,13:00,NO,ATL,,,,,,fieldturf,Mercedes-Benz Stadium
-2026_17_SEA_CAR,2026,REG,17,2027-01-03,13:00,SEA,CAR,,,,,outdoors,grass,Bank of America Stadium
-2026_17_IND_CLE,2026,REG,17,2027-01-03,13:00,IND,CLE,,,,,outdoors,grass,Huntington Bank Field
-2026_17_NYG_DAL,2026,REG,17,2027-01-03,13:00,NYG,DAL,,,,,,matrixturf,AT&T Stadium
-2026_17_WAS_JAX,2026,REG,17,2027-01-03,13:00,WAS,JAX,,,,,outdoors,grass,EverBank Stadium
-2026_17_KC_LAC,2026,REG,17,2027-01-03,13:00,KC,LAC,,,,,dome,matrixturf,SoFi Stadium
-2026_17_BUF_MIA,2026,REG,17,2027-01-03,13:00,BUF,MIA,,,,,outdoors,grass,Hard Rock Stadium
-2026_17_DEN_NE,2026,REG,17,2027-01-03,13:00,DEN,NE,,,,,outdoors,fieldturf,Gillette Stadium
-2026_17_MIN_NYJ,2026,REG,17,2027-01-03,13:00,MIN,NYJ,,,,,outdoors,fieldturf,MetLife Stadium
-2026_17_LA_TB,2026,REG,17,2027-01-03,13:00,LA,TB,,,,,outdoors,grass,Raymond James Stadium
-2026_17_PIT_TEN,2026,REG,17,2027-01-03,13:00,PIT,TEN,,,,,outdoors,grass,Nissan Stadium
-2026_17_LV_ARI,2026,REG,17,2027-01-03,16:05,LV,ARI,,,,,,grass,State Farm Stadium
-2026_17_DET_CHI,2026,REG,17,2027-01-03,16:25,DET,CHI,,,,,outdoors,grass,Soldier Field
-2026_17_PHI_SF,2026,REG,17,2027-01-03,20:20,PHI,SF,,,,,outdoors,grass,Levi's Stadium
-2026_17_HOU_GB,2026,REG,17,2027-01-04,20:15,HOU,GB,,,,,outdoors,grass,Lambeau Field
+2026_16_SF_KC,2026,REG,16,2026-12-27,16:25,SF,KC,,,-3.0,46.5,outdoors,grass,GEHA Field at Arrowhead Stadium
+2026_16_JAX_DAL,2026,REG,16,2026-12-27,20:20,JAX,DAL,,,-3.5,54.5,,matrixturf,AT&T Stadium
+2026_16_NYG_DET,2026,REG,16,2026-12-28,20:15,NYG,DET,,,5.5,50.5,dome,fieldturf,Ford Field
+2026_17_BAL_CIN,2026,REG,17,2026-12-31,20:15,BAL,CIN,,,7.0,51.5,outdoors,fieldturf,Paycor Stadium
+2026_17_NO_ATL,2026,REG,17,2027-01-03,13:00,NO,ATL,,,1.5,44.5,,fieldturf,Mercedes-Benz Stadium
+2026_17_SEA_CAR,2026,REG,17,2027-01-03,13:00,SEA,CAR,,,-3.5,44.5,outdoors,grass,Bank of America Stadium
+2026_17_IND_CLE,2026,REG,17,2027-01-03,13:00,IND,CLE,,,5.5,40.5,outdoors,grass,Huntington Bank Field
+2026_17_NYG_DAL,2026,REG,17,2027-01-03,13:00,NYG,DAL,,,2.5,52.5,,matrixturf,AT&T Stadium
+2026_17_WAS_JAX,2026,REG,17,2027-01-03,13:00,WAS,JAX,,,7.5,46.5,outdoors,grass,EverBank Stadium
+2026_17_KC_LAC,2026,REG,17,2027-01-03,13:00,KC,LAC,,,-8.5,46.5,dome,matrixturf,SoFi Stadium
+2026_17_BUF_MIA,2026,REG,17,2027-01-03,13:00,BUF,MIA,,,-16.5,47.5,outdoors,grass,Hard Rock Stadium
+2026_17_DEN_NE,2026,REG,17,2027-01-03,13:00,DEN,NE,,,-3.5,38.5,outdoors,fieldturf,Gillette Stadium
+2026_17_MIN_NYJ,2026,REG,17,2027-01-03,13:00,MIN,NYJ,,,-3.5,42.5,outdoors,fieldturf,MetLife Stadium
+2026_17_LA_TB,2026,REG,17,2027-01-03,13:00,LA,TB,,,-4.5,42.5,outdoors,grass,Raymond James Stadium
+2026_17_PIT_TEN,2026,REG,17,2027-01-03,13:00,PIT,TEN,,,-1.5,40.5,outdoors,grass,Nissan Stadium
+2026_17_LV_ARI,2026,REG,17,2027-01-03,16:05,LV,ARI,,,-3.0,45.5,,grass,State Farm Stadium
+2026_17_DET_CHI,2026,REG,17,2027-01-03,16:25,DET,CHI,,,3.5,53.5,outdoors,grass,Soldier Field
+2026_17_PHI_SF,2026,REG,17,2027-01-03,20:20,PHI,SF,,,15.5,45.5,outdoors,grass,Levi's Stadium
+2026_17_HOU_GB,2026,REG,17,2027-01-04,20:15,HOU,GB,,,4.5,45.5,outdoors,grass,Lambeau Field
 2026_18_SF_ARI,2026,REG,18,2027-01-10,13:00,SF,ARI,,,,,,grass,State Farm Stadium
 2026_18_PIT_BAL,2026,REG,18,2027-01-10,13:00,PIT,BAL,,,,,outdoors,grass,M&T Bank Stadium
 2026_18_NYJ_BUF,2026,REG,18,2027-01-10,13:00,NYJ,BUF,,,,,outdoors,a_turf,Highmark Stadium
