@@ -4,12 +4,13 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Jerry Jeudy,WR,CLE,reception_yds,7.5,-112,-115,3,37.0,30.2,5,5,29.5,1.0,5/5,BAL,
 16,Josh Cameron,WR,JAX,reception_yds,14.5,-120,-110,2,38.2,27.2,5,5,23.7,1.0,5/5,DAL,
 16,John Metchie III,WR,CAR,reception_yds,0.5,-104,-115,3,23.8,22.8,5,5,23.3,1.0,5/5,PIT,
+16,Marvin Harrison Jr.,WR,HOU,reception_yds,32.5,-114,-114,3,54.6,34.8,5,5,22.1,1.0,5/5,PHI,Questionable
 16,RJ Harvey,RB,DEN,reception_yds,26.5,-113,105,3,47.8,41.2,5,5,21.3,1.0,5/5,BUF,Questionable
 16,Samaje Perine,RB,CIN,rush_yds,4.5,-110,-120,2,25.2,22.8,5,5,20.7,1.0,5/5,IND,
 16,Tank Dell,WR,HOU,reception_yds,23.5,-112,-115,3,42.8,47.9,5,5,19.3,1.0,5/5,PHI,Questionable
 16,Andrei Iosivas,WR,CIN,reception_yds,6.5,-110,-114,2,25.4,25.4,5,5,18.9,1.0,5/5,IND,Questionable
 16,Drew Sample,TE,CIN,reception_yds,1.5,-115,-120,1,10.4,11.1,5,5,8.9,1.0,5/5,IND,
-16,Colbie Young,WR,CIN,reception_yds,0.5,-105,-120,2,8.0,7.0,5,5,7.5,1.0,5/5,IND,
+16,Colbie Young,WR,CIN,reception_yds,0.5,-105,-120,2,8.0,7.0,5,5,7.5,1.0,5/5,IND,Questionable
 16,Jerry Jeudy,WR,CLE,receptions,0.5,-205,152,2,2.8,2.5,5,5,2.3,1.0,5/5,BAL,
 16,Josh Cameron,WR,JAX,receptions,1.5,-190,142,2,3.4,2.1,5,5,1.9,1.0,5/5,DAL,
 16,Harold Fannin Jr.,TE,CLE,receptions,4.5,102,-125,2,6.2,4.9,5,5,1.7,1.0,5/5,BAL,
@@ -17,10 +18,11 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Tank Dell,WR,HOU,receptions,2.5,146,-190,2,3.8,3.4,5,5,1.3,1.0,5/5,PHI,Questionable
 16,Drew Sample,TE,CIN,receptions,0.5,-135,100,1,1.6,1.7,5,5,1.1,1.0,5/5,IND,
 16,John Metchie III,WR,CAR,receptions,0.5,-120,100,2,1.6,1.8,5,5,1.1,1.0,5/5,PIT,
+16,Marvin Harrison Jr.,WR,HOU,receptions,3.5,-190,154,2,4.6,2.8,5,5,1.1,1.0,5/5,PHI,Questionable
 16,Matthew Hibner,TE,BAL,receptions,0.5,182,175,2,1.6,1.3,5,5,1.1,1.0,5/5,CLE,
 16,Noah Gray,TE,KC,receptions,1.5,120,-147,3,2.4,2.0,5,5,0.9,1.0,5/5,SF,
 16,J.J. McCarthy,QB,NYG,pass_tds,0.5,-250,195,3,1.2,0.8,5,5,0.7,1.0,5/5,DET,
-16,Colbie Young,WR,CIN,receptions,0.5,-110,-114,2,1.0,1.0,5,5,0.5,1.0,5/5,IND,
+16,Colbie Young,WR,CIN,receptions,0.5,-110,-114,2,1.0,1.0,5,5,0.5,1.0,5/5,IND,Questionable
 16,Jacoby Brissett,QB,BAL,pass_yds,209.5,-114,-114,3,270.2,236.2,4,5,60.7,0.8,4/5,CLE,
 16,Chuba Hubbard,RB,CAR,rush_yds,80.5,-115,-112,3,128.6,96.7,4,5,48.1,0.8,4/5,PIT,
 16,Jakobi Meyers,WR,JAX,reception_yds,18.5,-114,-114,2,63.2,51.7,4,5,44.7,0.8,4/5,DAL,
@@ -38,7 +40,6 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Zay Flowers,WR,BAL,reception_yds,58.5,-112,-115,2,85.8,80.2,4,5,27.3,0.8,4/5,CLE,
 16,Seth McGowan,RB,IND,rush_yds,15.5,-110,-115,3,42.6,28.9,4,5,27.1,0.8,4/5,CIN,
 16,Cade Otton,TE,TB,reception_yds,18.5,-111,-114,3,44.6,33.4,4,5,26.1,0.8,4/5,ATL,
-16,C.J. Stroud,QB,HOU,pass_yds,227.5,-114,-114,3,253.4,266.4,4,5,25.9,0.8,4/5,PHI,
 16,George Pickens,WR,DAL,reception_yds,59.5,-110,-113,3,85.4,73.8,4,5,25.9,0.8,4/5,JAX,
 16,Antonio Williams,WR,WAS,reception_yds,28.5,-115,-111,3,53.4,43.8,4,5,24.9,0.8,4/5,MIN,
 16,Travis Kelce,TE,KC,reception_yds,41.5,-114,-109,3,64.2,59.5,4,5,22.7,0.8,4/5,SF,
@@ -49,7 +50,6 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Matthew Hibner,TE,BAL,reception_yds,7.5,-108,-120,2,21.8,17.9,4,5,14.3,0.8,4/5,CLE,
 16,Devaughn Vele,WR,NO,reception_yds,18.5,-114,-115,2,32.8,38.8,4,5,14.3,0.8,4/5,ARI,
 16,Theo Johnson,TE,NYG,reception_yds,0.5,-106,-125,1,13.8,13.0,4,5,13.3,0.8,4/5,DET,
-16,Marvin Harrison Jr.,WR,HOU,reception_yds,32.5,-114,-114,3,45.4,32.0,4,5,12.9,0.8,4/5,PHI,Questionable
 16,Justice Hill,RB,BAL,reception_yds,15.5,-120,-108,2,27.8,17.9,4,5,12.3,0.8,4/5,CLE,
 16,T.J. Hockenson,TE,MIN,reception_yds,43.5,-110,-113,3,55.2,46.5,4,5,11.7,0.8,4/5,WAS,
 16,Calvin Ridley,WR,TEN,reception_yds,8.5,-110,-112,2,19.8,18.0,4,5,11.3,0.8,4/5,LV,Questionable
@@ -60,15 +60,16 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Ryan Flournoy,WR,DAL,reception_yds,29.5,-110,-113,3,40.0,41.7,4,5,10.5,0.8,4/5,JAX,
 16,Chris Bell,WR,MIA,reception_yds,13.5,-112,-110,3,24.0,20.6,4,5,10.5,0.8,4/5,LAC,
 16,Mitchell Evans,TE,CAR,reception_yds,13.5,-110,-118,3,23.6,18.9,4,5,10.1,0.8,4/5,PIT,
+16,C.J. Stroud,QB,HOU,pass_yds,227.5,-114,-114,3,237.4,256.2,4,5,9.9,0.8,4/5,PHI,
 16,Chris Godwin,WR,TB,reception_yds,10.5,-115,-110,3,20.4,26.5,4,5,9.9,0.8,4/5,ATL,
 16,Greg Dulcich,TE,MIA,reception_yds,17.5,-110,-118,3,27.2,31.2,4,5,9.7,0.8,4/5,LAC,
 16,Hunter Henry,TE,NE,reception_yds,25.5,-112,-112,2,35.2,38.4,4,5,9.7,0.8,4/5,NYJ,
-16,C.J. Stroud,QB,HOU,rush_yds,7.5,-112,-111,3,16.6,14.5,4,5,9.1,0.8,4/5,PHI,
 16,Ben Yurosek,TE,MIN,reception_yds,4.5,-106,-111,3,13.4,14.4,4,5,8.9,0.8,4/5,WAS,Questionable
 16,Tyrone Tracy Jr.,RB,NYG,reception_yds,5.5,-110,-111,3,14.0,7.8,4,5,8.5,0.8,4/5,DET,
 16,Dohnte Meyers,WR,CIN,reception_yds,0.5,-110,-115,2,8.0,20.1,4,5,7.5,0.8,4/5,IND,
 16,Baker Mayfield,QB,TB,rush_yds,14.5,-111,-114,3,21.6,17.1,4,5,7.1,0.8,4/5,ATL,
 16,Michael Pittman Jr.,WR,PIT,reception_yds,4.5,-120,-111,2,11.4,18.7,4,5,6.9,0.8,4/5,CAR,
+16,C.J. Stroud,QB,HOU,rush_yds,7.5,-112,-111,3,14.2,14.5,4,5,6.7,0.8,4/5,PHI,
 16,Jonathan Taylor,RB,IND,reception_yds,19.5,-118,-111,3,26.0,25.0,4,5,6.5,0.8,4/5,CIN,
 16,Jacory Croskey-Merritt,RB,WAS,reception_yds,0.5,154,-180,2,6.8,7.4,4,5,6.3,0.8,4/5,MIN,Questionable
 16,Javonte Williams,RB,DAL,reception_yds,9.5,-113,-110,3,15.4,14.6,4,5,5.9,0.8,4/5,JAX,
@@ -111,7 +112,6 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Ashton Jeanty,RB,LV,receptions,3.5,-123,100,3,4.0,4.4,4,5,0.5,0.8,4/5,TEN,
 16,Kenneth Walker III,RB,KC,receptions,2.5,-120,-102,3,3.0,3.0,4,5,0.5,0.8,4/5,SF,
 16,Dohnte Meyers,WR,CIN,receptions,0.5,-112,100,2,0.8,1.7,4,5,0.3,0.8,4/5,IND,
-16,Marvin Harrison Jr.,WR,HOU,receptions,3.5,-190,154,2,3.8,2.5,4,5,0.3,0.8,4/5,PHI,Questionable
 16,Pat Freiermuth,TE,PIT,receptions,3.5,125,-170,1,3.8,3.3,4,5,0.3,0.8,4/5,CAR,
 16,Jordan Mason,RB,MIN,receptions,0.5,-172,135,2,0.8,0.6,4,5,0.3,0.8,4/5,WAS,Questionable
 16,Max Klare,TE,LA,reception_yds,7.5,-110,-111,3,17.3,17.3,3,3,9.8,1.0,3/3,SEA,
@@ -139,6 +139,7 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Derrick Henry,RB,BAL,rush_yds,35.5,-115,-112,2,50.6,67.3,3,5,15.1,0.6,3/5,CLE,
 16,Mike Washington Jr.,RB,LV,rush_yds,26.5,-113,-110,3,41.2,34.4,3,5,14.7,0.6,3/5,TEN,Questionable
 16,DeMario Douglas,WR,NE,reception_yds,20.5,-110,100,2,34.8,43.4,3,5,14.3,0.6,3/5,NYJ,
+16,Woody Marks,RB,HOU,rush_yds,20.5,-110,-115,3,34.6,40.3,3,5,14.1,0.6,3/5,PHI,
 16,Garrett Wilson,WR,NYJ,reception_yds,58.5,-113,-110,3,72.4,68.4,3,5,13.9,0.6,3/5,NE,Questionable
 16,Brock Bowers,TE,LV,reception_yds,63.5,-113,-110,3,77.2,84.1,3,5,13.7,0.6,3/5,TEN,
 16,Fernando Mendoza,QB,LV,pass_yds,190.5,-110,-111,3,203.8,177.8,3,5,13.3,0.6,3/5,TEN,
@@ -150,13 +151,11 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Jordan Addison,WR,MIN,reception_yds,41.5,-113,-110,3,53.2,44.9,3,5,11.7,0.6,3/5,WAS,
 16,Dak Prescott,QB,DAL,pass_yds,255.5,-112,-112,3,266.6,265.3,3,5,11.1,0.6,3/5,JAX,
 16,Anthony Gould,WR,IND,reception_yds,26.5,-115,-112,3,37.4,18.5,3,5,10.9,0.6,3/5,CIN,
-16,Woody Marks,RB,HOU,rush_yds,20.5,-110,-115,3,31.0,38.2,3,5,10.5,0.6,3/5,PHI,
 16,Dak Prescott,QB,DAL,rush_yds,10.5,-106,-110,3,20.8,14.7,3,5,10.3,0.6,3/5,JAX,
 16,Emeka Egbuka,WR,TB,reception_yds,31.5,-118,-111,3,41.8,40.6,3,5,10.3,0.6,3/5,ATL,Questionable
 16,Kyle Pitts,TE,ATL,reception_yds,29.5,-114,-114,3,39.6,29.9,3,5,10.1,0.6,3/5,TB,
 16,Ja'Kobi Lane,WR,BAL,reception_yds,33.5,-120,-110,3,43.4,36.6,3,5,9.9,0.6,3/5,CLE,Questionable
 16,Jayden Daniels,QB,WAS,rush_yds,26.5,-114,-110,3,36.4,38.5,3,5,9.9,0.6,3/5,MIN,
-16,Nico Collins,WR,HOU,reception_yds,49.5,-115,-112,3,59.0,64.4,3,5,9.5,0.6,3/5,PHI,
 16,Aaron Jones,RB,MIN,reception_yds,13.5,-113,-107,3,21.8,15.1,3,5,8.3,0.6,3/5,WAS,
 16,Evan Engram,TE,DEN,reception_yds,18.5,-113,-111,3,26.2,21.4,3,5,7.7,0.6,3/5,BUF,
 16,Jaylen Wright,RB,MIA,reception_yds,0.5,104,-120,2,8.0,4.8,3,5,7.5,0.6,3/5,LAC,
@@ -185,7 +184,7 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Jonah Coleman,RB,DEN,receptions,1.5,125,-149,3,3.6,3.1,3,5,2.1,0.6,3/5,BUF,Questionable
 16,Blake Corum,RB,LA,reception_yds,11.5,-108,-110,3,13.2,11.8,3,5,1.7,0.6,3/5,SEA,
 16,Simi Fehoko,WR,ARI,reception_yds,18.5,-109,-113,3,20.0,9.8,3,5,1.5,0.6,3/5,NO,
-16,Nico Collins,WR,HOU,receptions,3.5,-112,-105,2,4.8,5.1,3,5,1.3,0.6,3/5,PHI,
+16,Nico Collins,WR,HOU,receptions,3.5,-112,-105,2,4.8,4.9,3,5,1.3,0.6,3/5,PHI,
 16,Ryan Flournoy,WR,DAL,receptions,2.5,130,124,3,3.6,3.7,3,5,1.1,0.6,3/5,JAX,
 16,Greg Dulcich,TE,MIA,receptions,2.5,-138,105,2,3.6,3.2,3,5,1.1,0.6,3/5,LAC,
 16,RJ Harvey,RB,DEN,receptions,3.5,-115,-102,3,4.6,4.8,3,5,1.1,0.6,3/5,BUF,Questionable
@@ -218,11 +217,11 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Reggie Virgil,WR,ARI,receptions,1.5,-106,-111,3,2.0,2.0,3,5,0.5,0.6,3/5,NO,
 16,Mitchell Evans,TE,CAR,receptions,2.5,142,-165,2,2.8,1.9,3,5,0.3,0.6,3/5,PIT,
 16,Malachi Fields,WR,NYG,receptions,1.5,-180,140,2,1.8,2.2,3,5,0.3,0.6,3/5,DET,
+16,Woody Marks,RB,HOU,receptions,2.5,-144,110,2,2.8,2.1,3,5,0.3,0.6,3/5,PHI,
 16,Zay Flowers,WR,BAL,receptions,5.5,116,-140,2,5.8,5.5,3,5,0.3,0.6,3/5,CLE,
 16,Adam Trautman,TE,DEN,receptions,1.5,150,-193,3,1.8,1.5,3,5,0.3,0.6,3/5,BUF,
 16,Xavier Gipson,WR,NYG,receptions,0.5,-120,-108,2,0.6,0.6,3,5,0.1,0.6,3/5,DET,
 16,Brian Thomas Jr,WR,JAX,receptions,0.5,-114,-105,2,0.6,1.2,3,5,0.1,0.6,3/5,DAL,
-16,Woody Marks,RB,HOU,receptions,2.5,-144,110,2,2.6,2.2,3,5,0.1,0.6,3/5,PHI,
 16,Derrick Henry,RB,BAL,receptions,2.5,142,-175,2,2.6,1.8,3,5,0.1,0.6,3/5,CLE,
 16,CeeDee Lamb,WR,DAL,reception_yds,91.5,-113,-110,3,91.6,97.3,3,5,0.1,0.6,3/5,JAX,
 16,Josh Jacobs,RB,GB,receptions,2.5,-186,140,2,2.6,3.0,3,5,0.1,0.6,3/5,CHI,
@@ -236,7 +235,7 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Breece Hall,RB,NYJ,receptions,2.5,-116,-104,3,2.2,2.7,3,5,-0.3,0.6,3/5,NE,
 16,Rhamondre Stevenson,RB,NE,reception_yds,20.5,-107,-117,1,20.0,25.6,3,5,-0.5,0.6,3/5,NYJ,
 16,Trey McBride,TE,ARI,reception_yds,60.5,-109,-113,3,58.6,63.6,3,5,-1.9,0.6,3/5,NO,
-16,Chase Brown,RB,CIN,reception_yds,23.5,-114,-114,2,20.6,24.9,3,5,-2.9,0.6,3/5,IND,
+16,Chase Brown,RB,CIN,reception_yds,23.5,-114,-114,2,20.6,24.9,3,5,-2.9,0.6,3/5,IND,Questionable
 16,Malik Willis,QB,MIA,rush_yds,34.5,-115,-110,3,31.6,30.0,3,5,-2.9,0.6,3/5,LAC,
 16,Tony Pollard,RB,TEN,reception_yds,14.5,-110,-114,2,10.0,13.3,3,5,-4.5,0.6,3/5,LV,
 16,Bhayshul Tuten,RB,JAX,rush_yds,65.5,-118,-112,2,59.8,65.9,3,5,-5.7,0.6,3/5,DAL,
@@ -272,12 +271,12 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Ashton Jeanty,RB,LV,rush_yds,43.5,-109,-113,3,46.4,42.4,2,5,2.9,0.4,2/5,TEN,
 16,Ashton Dulin,WR,IND,reception_yds,12.5,-112,-111,3,15.2,16.0,2,5,2.7,0.4,2/5,CIN,
 16,Tutu Atwell,WR,LA,reception_yds,18.5,-111,-108,3,21.2,21.0,2,5,2.7,0.4,2/5,SEA,
-16,Xavier Hutchinson,WR,HOU,reception_yds,33.5,-115,-114,3,35.6,37.4,2,5,2.1,0.4,2/5,PHI,
 16,Rachaad White,RB,WAS,rush_yds,4.5,-112,-110,3,6.6,23.7,2,5,2.1,0.4,2/5,MIN,
 16,Tyrone Tracy Jr.,RB,NYG,rush_yds,17.5,-110,-115,3,19.2,12.4,2,5,1.7,0.4,2/5,DET,
 16,Noah Fant,TE,NO,reception_yds,9.5,-110,-118,2,11.0,11.6,2,5,1.5,0.4,2/5,ARI,
 16,Isaiah Likely,TE,NYG,reception_yds,40.5,-114,-114,3,41.6,55.9,2,5,1.1,0.4,2/5,DET,
 16,Darnell Washington,TE,PIT,reception_yds,18.5,-120,-110,2,19.4,27.0,2,5,0.9,0.4,2/5,CAR,
+16,Xavier Hutchinson,WR,HOU,reception_yds,33.5,-115,-114,3,34.0,35.2,2,5,0.5,0.4,2/5,PHI,
 16,Mike Gesicki,TE,CIN,receptions,1.5,120,-158,2,1.8,2.2,2,5,0.3,0.4,2/5,IND,
 16,Cam Skattebo,RB,NYG,receptions,1.5,-205,158,2,1.8,1.8,2,5,0.3,0.4,2/5,DET,
 16,J.J. McCarthy,QB,NYG,rush_yds,12.5,-106,-110,3,12.8,14.9,2,5,0.3,0.4,2/5,DET,
@@ -286,10 +285,9 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Bam Knight,RB,ARI,rush_yds,26.5,-113,-113,1,26.8,32.7,2,5,0.3,0.4,2/5,NO,
 16,Ted Hurst III,WR,TB,receptions,3.5,152,125,2,3.8,2.3,2,5,0.3,0.4,2/5,ATL,
 16,Isaiah Likely,TE,NYG,receptions,3.5,-135,108,2,3.6,5.2,2,5,0.1,0.4,2/5,DET,
-16,C.J. Stroud,QB,HOU,pass_tds,1.5,178,-220,3,1.6,1.9,2,5,0.1,0.4,2/5,PHI,
 16,Travis Hunter,CB,JAX,receptions,0.5,100,-132,2,0.6,0.9,2,5,0.1,0.4,2/5,DAL,
 16,Tony Pollard,RB,TEN,receptions,2.5,-125,100,2,2.6,2.5,2,5,0.1,0.4,2/5,LV,
-16,Treylon Burks,WR,WAS,reception_yds,33.5,-112,-115,3,33.6,35.7,2,5,0.1,0.4,2/5,MIN,
+16,Treylon Burks,WR,WAS,reception_yds,33.5,-112,-115,3,33.6,35.7,2,5,0.1,0.4,2/5,MIN,Out
 16,Christian Watson,WR,GB,receptions,4.5,-112,-115,2,4.6,5.1,2,5,0.1,0.4,2/5,CHI,
 16,Bo Nix,QB,DEN,pass_tds,1.5,-130,112,3,1.6,1.4,2,5,0.1,0.4,2/5,BUF,
 16,Michael Mayer,TE,LV,receptions,2.5,-114,105,3,2.6,3.7,2,5,0.1,0.4,2/5,TEN,
@@ -300,6 +298,7 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Harrison Wallace III,WR,ARI,receptions,4.5,130,119,3,4.6,4.6,2,5,0.1,0.4,2/5,NO,
 16,Samaje Perine,RB,CIN,receptions,1.5,-185,168,2,1.4,1.4,2,5,-0.1,0.4,2/5,IND,
 16,Tyrone Tracy Jr.,RB,NYG,receptions,1.5,175,-210,2,1.4,0.8,2,5,-0.1,0.4,2/5,DET,
+16,C.J. Stroud,QB,HOU,pass_tds,1.5,178,-220,3,1.4,1.9,2,5,-0.1,0.4,2/5,PHI,
 16,DK Metcalf,WR,PIT,receptions,3.5,-105,-125,1,3.4,3.7,2,5,-0.1,0.4,2/5,CAR,
 16,Germie Bernard,WR,PIT,receptions,3.5,-130,-105,1,3.4,3.8,2,5,-0.1,0.4,2/5,CAR,
 16,Michael Pittman Jr.,WR,PIT,receptions,1.5,-175,130,1,1.4,1.7,2,5,-0.1,0.4,2/5,CAR,
@@ -316,10 +315,11 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Fernando Mendoza,QB,LV,pass_tds,1.5,173,-196,3,1.2,1.0,2,5,-0.3,0.4,2/5,TEN,
 16,Josh Downs,WR,KC,receptions,3.5,134,120,3,3.2,3.5,2,5,-0.3,0.4,2/5,SF,
 16,Xavier Worthy,WR,KC,receptions,1.5,154,-175,3,1.2,2.8,2,5,-0.3,0.4,2/5,SF,
-16,Amon-Ra St. Brown,WR,DET,receptions,6.5,-101,128,3,6.2,6.9,2,5,-0.3,0.4,2/5,NYG,Questionable
+16,Amon-Ra St. Brown,WR,DET,receptions,6.5,-101,128,3,6.2,6.9,2,5,-0.3,0.4,2/5,NYG,
 16,Jared Goff,QB,DET,pass_tds,1.5,135,-161,3,1.2,1.7,2,5,-0.3,0.4,2/5,NYG,
 16,Kirk Cousins,QB,MIN,pass_tds,1.5,-168,137,3,1.2,1.9,2,5,-0.3,0.4,2/5,WAS,
 16,Adonai Mitchell,WR,NYJ,receptions,2.5,107,-120,3,2.2,2.7,2,5,-0.3,0.4,2/5,NE,
+16,Nico Collins,WR,HOU,reception_yds,49.5,-115,-112,3,49.0,60.1,2,5,-0.5,0.4,2/5,PHI,
 16,Justice Hill,RB,BAL,receptions,4.5,136,-160,2,4.0,2.9,2,5,-0.5,0.4,2/5,CLE,
 16,Laquon Treadwell,WR,IND,receptions,2.5,114,-125,2,2.0,1.9,2,5,-0.5,0.4,2/5,CIN,
 16,Tyler Warren,TE,IND,receptions,4.5,-150,118,2,4.0,4.8,2,5,-0.5,0.4,2/5,CIN,
@@ -332,7 +332,7 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Jacoby Brissett,QB,BAL,rush_yds,2.5,-105,-108,2,1.6,7.3,2,5,-0.9,0.4,2/5,CLE,
 16,Dylan Sampson,RB,CLE,reception_yds,26.5,-115,-110,3,25.4,27.6,2,5,-1.1,0.4,2/5,BAL,
 16,Tommy DeVito,QB,NE,rush_yds,14.5,-114,-107,3,13.4,9.9,2,5,-1.1,0.4,2/5,NYJ,
-16,Amon-Ra St. Brown,WR,DET,reception_yds,75.5,-110,-113,3,74.0,80.4,2,5,-1.5,0.4,2/5,NYG,Questionable
+16,Amon-Ra St. Brown,WR,DET,reception_yds,75.5,-110,-113,3,74.0,80.4,2,5,-1.5,0.4,2/5,NYG,
 16,Xavier Restrepo,WR,TEN,receptions,6.5,-110,-115,2,4.2,3.4,2,5,-2.3,0.4,2/5,LV,
 16,Sam LaPorta,TE,DET,reception_yds,36.5,-110,-113,3,34.0,41.8,2,5,-2.5,0.4,2/5,NYG,
 16,Jonnu Smith,TE,GB,reception_yds,14.5,-114,-110,3,11.4,17.8,2,5,-3.1,0.4,2/5,CHI,Questionable
@@ -341,19 +341,19 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Josh Downs,WR,KC,reception_yds,40.5,-110,-114,3,36.2,39.2,2,5,-4.3,0.4,2/5,SF,
 16,Rico Dowdle,RB,PIT,reception_yds,13.5,-111,-115,2,8.4,12.0,2,5,-5.1,0.4,2/5,CAR,Questionable
 16,Deion Burks,WR,IND,reception_yds,12.5,-110,-114,3,7.0,7.9,2,5,-5.5,0.4,2/5,CIN,
-16,Dalton Schultz,TE,HOU,reception_yds,27.5,-110,-111,3,21.8,34.6,2,5,-5.7,0.4,2/5,PHI,
 16,Jaylen Warren,RB,PIT,rush_yds,45.5,-111,-118,1,39.6,65.5,2,5,-5.9,0.4,2/5,CAR,
 16,Stefon Diggs,WR,WAS,reception_yds,58.5,-115,-112,3,52.6,49.9,2,5,-5.9,0.4,2/5,MIN,
 16,Kenneth Walker III,RB,KC,rush_yds,86.5,-113,-111,3,80.6,100.4,2,5,-5.9,0.4,2/5,SF,
 16,Tony Pollard,RB,TEN,rush_yds,106.5,-112,-115,2,99.0,80.2,2,5,-7.5,0.4,2/5,LV,
 16,Tyler Warren,TE,IND,reception_yds,44.5,-112,-115,3,37.0,38.3,2,5,-7.5,0.4,2/5,CIN,
+16,Dalton Schultz,TE,HOU,reception_yds,27.5,-110,-111,3,19.6,32.3,2,5,-7.9,0.4,2/5,PHI,
 16,J.K. Dobbins,RB,JAX,rush_yds,34.5,-114,-114,2,26.2,35.3,2,5,-8.3,0.4,2/5,DAL,
 16,Jordan Love,QB,GB,pass_yds,261.5,-114,-114,3,251.8,276.9,2,5,-9.7,0.4,2/5,CHI,
 16,Jonah Coleman,RB,DEN,rush_yds,72.5,-113,-111,3,62.8,50.5,2,5,-9.7,0.4,2/5,BUF,Questionable
 16,Harold Fannin Jr.,TE,CLE,reception_yds,83.5,-112,-115,3,72.6,58.3,2,5,-10.9,0.4,2/5,BAL,
 16,Juwan Johnson,TE,NO,reception_yds,44.5,-112,-118,2,31.2,34.2,2,5,-13.3,0.4,2/5,ARI,
 16,Gunnar Helm,TE,TEN,reception_yds,52.5,-112,-115,2,31.6,26.2,2,5,-20.9,0.4,2/5,LV,
-16,Chase Brown,RB,CIN,rush_yds,67.5,-118,-112,2,45.4,47.7,2,5,-22.1,0.4,2/5,IND,
+16,Chase Brown,RB,CIN,rush_yds,67.5,-118,-112,2,45.4,47.7,2,5,-22.1,0.4,2/5,IND,Questionable
 16,Geno Smith,QB,NYJ,pass_yds,225.5,-111,-113,3,199.8,219.8,2,5,-25.7,0.4,2/5,NE,
 16,Shedeur Sanders,QB,CLE,pass_yds,217.5,-114,-114,3,189.8,135.9,2,5,-27.7,0.4,2/5,BAL,
 16,Malik Willis,QB,MIA,pass_yds,188.5,-114,-114,3,158.8,167.3,2,5,-29.7,0.4,2/5,LAC,
@@ -373,7 +373,6 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Denzel Boston,WR,CLE,reception_yds,31.5,-111,-114,3,32.2,43.8,1,5,0.7,0.2,1/5,BAL,Questionable
 16,Breece Hall,RB,NYJ,reception_yds,20.5,-113,-105,3,21.0,25.9,1,5,0.5,0.2,1/5,NE,
 16,Matthew Stafford,QB,LA,rush_yds,0.5,118,-141,2,0.8,1.6,1,5,0.3,0.2,1/5,SEA,
-16,Woody Marks,RB,HOU,reception_yds,17.5,-112,-105,3,17.6,14.3,1,5,0.1,0.2,1/5,PHI,
 16,Calvin Ridley,WR,TEN,receptions,1.5,146,-195,2,1.6,1.3,1,5,0.1,0.2,1/5,LV,Questionable
 16,Mark Andrews,TE,BAL,receptions,3.5,-145,120,2,3.4,3.4,1,5,-0.1,0.2,1/5,CLE,
 16,Daniel Bellinger,TE,TEN,receptions,1.5,-225,180,2,1.4,1.3,1,5,-0.1,0.2,1/5,LV,
@@ -384,26 +383,27 @@ week,player,position,team,market,line,best_over,best_under,books,last5_avg,seaso
 16,Anthony Gould,WR,IND,receptions,2.5,105,-118,2,2.0,1.0,1,5,-0.5,0.2,1/5,CIN,
 16,Jordan Mason,RB,MIN,reception_yds,2.5,-108,-113,2,2.0,1.7,1,5,-0.5,0.2,1/5,WAS,Questionable
 16,Bryce Young,QB,CAR,rush_yds,1.5,-120,-106,2,0.8,3.7,1,5,-0.7,0.2,1/5,PIT,
+16,Woody Marks,RB,HOU,reception_yds,17.5,-112,-105,3,16.8,14.1,1,5,-0.7,0.2,1/5,PHI,
 16,Courtland Sutton,WR,DEN,receptions,2.5,130,-157,3,1.8,2.2,1,5,-0.7,0.2,1/5,BUF,
 16,Evan Engram,TE,DEN,receptions,2.5,129,-160,3,1.8,1.9,1,5,-0.7,0.2,1/5,BUF,
 16,Elijah Higgins,TE,ARI,receptions,1.5,151,-185,3,0.8,1.7,1,5,-0.7,0.2,1/5,NO,
 16,Simi Fehoko,WR,ARI,receptions,2.5,142,125,3,1.8,0.8,1,5,-0.7,0.2,1/5,NO,
 16,Trey McBride,TE,ARI,receptions,6.5,-106,-115,3,5.8,7.3,1,5,-0.7,0.2,1/5,NO,
-16,Dalton Schultz,TE,HOU,receptions,3.5,146,140,2,2.6,3.5,1,5,-0.9,0.2,1/5,PHI,
+16,Xavier Hutchinson,WR,HOU,receptions,4.5,110,-144,2,3.6,3.2,1,5,-0.9,0.2,1/5,PHI,
 16,Anthony Richardson,QB,IND,pass_tds,1.5,178,-200,3,0.6,0.6,1,5,-0.9,0.2,1/5,CIN,
 16,Bijan Robinson,RB,ATL,receptions,4.5,-120,-102,2,3.6,3.5,1,5,-0.9,0.2,1/5,TB,
 16,Jayden Daniels,QB,WAS,pass_tds,1.5,-160,145,3,0.6,1.1,1,5,-0.9,0.2,1/5,MIN,
 16,Stefon Diggs,WR,WAS,receptions,5.5,-105,-122,2,4.6,4.5,1,5,-0.9,0.2,1/5,MIN,
-16,Treylon Burks,WR,WAS,receptions,2.5,170,168,2,1.6,1.8,1,5,-0.9,0.2,1/5,MIN,
+16,Treylon Burks,WR,WAS,receptions,2.5,170,168,2,1.6,1.8,1,5,-0.9,0.2,1/5,MIN,Out
 16,Caleb Douglas,WR,MIA,receptions,3.5,-112,-110,2,2.6,3.2,1,5,-0.9,0.2,1/5,LAC,
 16,Noah Fant,TE,NO,receptions,2.5,-165,140,2,1.6,1.5,1,5,-0.9,0.2,1/5,ARI,
 16,Brenton Strange,TE,JAX,receptions,3.5,-130,115,2,2.4,3.2,1,5,-1.1,0.2,1/5,DAL,
-16,Xavier Hutchinson,WR,HOU,receptions,4.5,110,-144,2,3.4,3.2,1,5,-1.1,0.2,1/5,PHI,
+16,Dalton Schultz,TE,HOU,receptions,3.5,146,140,2,2.4,3.3,1,5,-1.1,0.2,1/5,PHI,
 16,Gunnar Helm,TE,TEN,receptions,4.5,130,-145,2,3.4,2.9,1,5,-1.1,0.2,1/5,LV,
 16,CeeDee Lamb,WR,DAL,receptions,7.5,113,-135,3,6.4,7.3,1,5,-1.1,0.2,1/5,JAX,
 16,Savion Williams,WR,GB,receptions,3.5,-104,100,2,2.4,2.6,1,5,-1.1,0.2,1/5,CHI,
 16,Travis Etienne Jr.,RB,NO,receptions,3.5,170,-210,2,2.4,2.9,1,5,-1.1,0.2,1/5,ARI,
-16,Chase Brown,RB,CIN,receptions,4.5,110,120,2,3.2,4.5,1,5,-1.3,0.2,1/5,IND,
+16,Chase Brown,RB,CIN,receptions,4.5,110,120,2,3.2,4.5,1,5,-1.3,0.2,1/5,IND,Questionable
 16,Tee Higgins,WR,CIN,receptions,5.5,-128,110,2,4.2,5.3,1,5,-1.3,0.2,1/5,IND,
 16,Breece Hall,RB,NYJ,rush_yds,48.5,-113,-110,3,46.2,50.6,1,5,-2.3,0.2,1/5,NE,
 16,Ja'Marr Chase,WR,CIN,receptions,9.5,-120,100,2,6.8,7.0,1,5,-2.7,0.2,1/5,IND,
