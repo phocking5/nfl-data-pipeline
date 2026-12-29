@@ -15507,8 +15507,11 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0026190,Calais Campbell,DE,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,calais campbell
 00-0026498,Matthew Stafford,QB,LA,SEA,2026,16,REG,2026_16_LA_SEA,24,41,191,0,2,1,0,0,0,0,0,0,3.64,matthew stafford
 00-0027114,Thomas Morstead,P,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,thomas morstead
+00-0027940,Von Miller,OLB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,von miller
 00-0027962,Cameron Jordan,LB,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cameron jordan
 00-0027969,Cameron Heyward,DE,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cameron heyward
+00-0029255,Bobby Wagner,MLB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,bobby wagner
+00-0029316,Kelvin Beachum,OT,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kelvin beachum
 00-0029597,Justin Tucker,K,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,justin tucker
 00-0029604,Kirk Cousins,QB,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,27,36,231,0,1,1,1,1,0,0,0,0,13.34,kirk cousins
 00-0029606,Harrison Smith,FS,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,harrison smith
@@ -15527,10 +15530,12 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0031054,DaQuan Jones,DE,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,daquan jones
 00-0031136,Chris Boswell,K,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,chris boswell
 00-0031203,Cairo Santos,K,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cairo santos
+00-0031270,Shelby Harris,DE,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,shelby harris
 00-0031364,Jadeveon Clowney,DE,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jadeveon clowney
 00-0031388,Aaron Donald,DE,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,aaron donald
 00-0031411,DeMarcus Lawrence,LB,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,demarcus lawrence
 00-0031492,Jason Myers,K,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jason myers
+00-0031503,Jameis Winston,QB,NYG,DET,2026,16,REG,2026_16_NYG_DET,2,3,26,0,0,0,0,0,0,0,0,0,1.04,jameis winston
 00-0031565,Danielle Hunter,DE,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,danielle hunter
 00-0031576,Za'Darius Smith,DE,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zadarius smith
 00-0031583,Grady Jarrett,DT,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,grady jarrett
@@ -15545,6 +15550,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0032387,Jarran Reed,DT,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jarran reed
 00-0032394,Nick Vannett,TE,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nick vannett
 00-0032399,Miles Killebrew,SAF,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,miles killebrew
+00-0032424,DJ Reader,DT,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dj reader
 00-0032464,Kalif Raymond,WR,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,3,2,7,0,2.7,kalif raymond
 00-0032569,Wil Lutz,K,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,wil lutz
 00-0032726,Ka'imi Fairbairn,K,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kaimi fairbairn
@@ -15562,6 +15568,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0033082,Lucas Patrick,C,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,lucas patrick
 00-0033090,Hunter Henry,TE,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,3,2,17,0,3.7,hunter henry
 00-0033093,Jonathan Bullard,DE,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jonathan bullard
+00-0033106,Jared Goff,QB,DET,NYG,2026,16,REG,2026_16_NYG_DET,24,32,275,1,0,0,0,0,0,0,0,0,13.0,jared goff
 00-0033110,Tyler Higbee,TE,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,4,2,24,0,4.4,tyler higbee
 00-0033119,Jacoby Brissett,QB,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,22,33,217,1,1,4,13,0,0,0,0,0,11.98,jacoby brissett
 00-0033120,Kenny Clark,NT,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kenny clark
@@ -15572,6 +15579,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0033281,Marlon Humphrey,CB,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,marlon humphrey
 00-0033288,George Kittle,TE,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,4,2,27,0,4.7,george kittle
 00-0033293,Aaron Jones,RB,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,13,71,0,3,3,24,0,12.5,aaron jones
+00-0033294,Chuck Clark,SAF,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,chuck clark
 00-0033297,D.J. Jones,DT,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dj jones
 00-0033336,Eric Wilson,LB,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,eric wilson
 00-0033381,Adam Butler,DT,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,adam butler
@@ -15599,6 +15607,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0033897,Joe Mixon,RB,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,7,13,0,1,1,4,0,2.7,joe mixon
 00-0033904,Dion Dawkins,OT,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dion dawkins
 00-0033906,Alvin Kamara,RB,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,2,9,0,1,1,24,1,10.3,alvin kamara
+00-0033907,Dawuane Smoot,DE,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dawuane smoot
 00-0033908,Cooper Kupp,WR,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,3,1,12,0,2.2,cooper kupp
 00-0033914,Alex Anzalone,MLB,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,alex anzalone
 00-0033921,Chris Godwin Jr.,WR,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,1,12,0,5,3,46,0,8.8,chris godwin
@@ -15613,6 +15622,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0034162,J.K. Scott,P,LAC,MIA,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jk scott
 00-0034163,Jacob Martin,DE,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jacob martin
 00-0034173,Eddy Pineiro,K,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,eddy pineiro
+00-0034248,Elijah Campbell,DB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,elijah campbell
 00-0034251,Daniel Ekuale,DT,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,daniel ekuale
 00-0034275,Folorunso Fatukasi,DT,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,folorunso fatukasi
 00-0034278,Tremon Smith,CB,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tremon smith
@@ -15628,8 +15638,10 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0034376,Taron Johnson,CB,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,taron johnson
 00-0034381,Josh Sweat,LB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,josh sweat
 00-0034383,Dalton Schultz,TE,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,1,0,0,0,0.0,dalton schultz
+00-0034384,D.J. Reed,CB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dj reed
 00-0034397,Tim Settle,DT,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tim settle
 00-0034413,Foyesade Oluokun,LB,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,foyesade oluokun
+00-0034418,Cedrick Wilson Jr.,WR,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,2,2,22,0,4.2,cedrick wilson
 00-0034431,Zaire Franklin,OLB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zaire franklin
 00-0034437,Logan Cooke,P,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,logan cooke
 00-0034465,Jeremy Reaves,DB,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jeremy reaves
@@ -15676,6 +15688,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0035112,Patrick Mekari,OT,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,patrick mekari
 00-0035133,Keisean Nixon,DB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,keisean nixon
 00-0035144,Mack Wilson,LB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,mack wilson
+00-0035156,Jack Fox,P,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jack fox
 00-0035190,AJ Cole,P,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,aj cole
 00-0035192,Joey Slye,K,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,joey slye
 00-0035202,Del'Shawn Phillips,LB,LAC,MIA,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,delshawn phillips
@@ -15688,6 +15701,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0035240,Jahlani Tavai,LB,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jahlani tavai
 00-0035242,Erik McCoy,C,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,erik mccoy
 00-0035248,Zach Allen,DE,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zach allen
+00-0035250,Devin Singletary,RB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,2,10,0,0,0,0,0,1.0,devin singletary
 00-0035261,Tony Pollard,RB,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,19,51,1,5,5,44,0,20.5,tony pollard
 00-0035262,Drue Tranquill,LB,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,drue tranquill
 00-0035269,Matt Gay,K,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,matt gay
@@ -15712,6 +15726,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0035617,Troy Reeder,LB,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,troy reeder
 00-0035631,Drew Sample,TE,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,2,2,20,0,4.0,drew sample
 00-0035632,Amani Hooker,SAF,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,amani hooker
+00-0035637,Rock Ya-Sin,CB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,rock ya sin
 00-0035640,DK Metcalf,WR,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,11,4,47,0,8.7,dk metcalf
 00-0035642,Josh Hines-Allen,DE,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,josh hines allen
 00-0035643,Jeffery Simmons,DT,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jeffery simmons
@@ -15728,6 +15743,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0035699,Jamel Dean,CB,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jamel dean
 00-0035700,Josh Jacobs,RB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,16,29,0,4,2,7,0,5.6,josh jacobs
 00-0035705,Jalen Thompson,DB,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jalen thompson
+00-0035707,Devin White,LB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,devin white
 00-0035710,Daniel Jones,QB,ATL,TB,2026,16,REG,2026_16_TB_ATL,20,31,196,0,1,0,0,0,0,0,0,0,5.84,daniel jones
 00-0035717,Nick Bosa,DE,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nick bosa
 00-0035718,Quinnen Williams,DT,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,quinnen williams
@@ -15743,6 +15759,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036036,Terence Steele,OT,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,terence steele
 00-0036040,Juwan Johnson,TE,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,1,1,42,1,11.2,juwan johnson
 00-0036081,Broderick Washington,DT,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,broderick washington
+00-0036124,Khalil Dorsey,CB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,khalil dorsey
 00-0036130,Nnamdi Madubuike,DT,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nnamdi madubuike
 00-0036132,Ben Bredeson,G,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ben bredeson
 00-0036139,Rico Dowdle,RB,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,7,20,0,4,1,11,0,4.1,rico dowdle
@@ -15765,6 +15782,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036267,Jedrick Wills,OT,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jedrick wills
 00-0036271,Quez Watkins,WR,IND,CIN,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,2,0,0,0,0.0,quez watkins
 00-0036275,D'Andre Swift,RB,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,19,63,2,2,2,17,0,22.0,dandre swift
+00-0036280,Malik Harrison,LB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,malik harrison
 00-0036282,Grant Delpit,SAF,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,grant delpit
 00-0036285,A.J. Terrell,CB,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,aj terrell
 00-0036286,K'Lavon Chaisson,LB,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,klavon chaisson
@@ -15779,6 +15797,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036329,Ashtyn Davis,SAF,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ashtyn davis
 00-0036331,Devin Duvernay,WR,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,devin duvernay
 00-0036333,Alex Highsmith,LB,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,alex highsmith
+00-0036335,DJ Wonnum,DE,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dj wonnum
 00-0036337,James Lynch,DT,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,james lynch
 00-0036338,Troy Dye,LB,LAC,MIA,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,troy dye
 00-0036345,K.J. Osborn,WR,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kj osborn
@@ -15789,6 +15808,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036362,Willie Gay Jr.,LB,MIA,LAC,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,willie gay
 00-0036375,Amik Robertson,CB,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,amik robertson
 00-0036380,Alohi Gilman,SAF,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,alohi gilman
+00-0036386,Andrew Thomas,OT,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,andrew thomas
 00-0036388,Xavier McKinney,SAF,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,xavier mckinney
 00-0036395,K'Von Wallace,SAF,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kvon wallace
 00-0036407,Jerry Jeudy,WR,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,1,1,12,0,2.2,jerry jeudy
@@ -15810,15 +15830,18 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036561,Keith Taylor,CB,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,keith taylor
 00-0036564,Talanoa Hufanga,SAF,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,talanoa hufanga
 00-0036568,Roy Lopez,DT,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,roy lopez
+00-0036587,Ar'Darius Washington,SAF,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ardarius washington
 00-0036590,Quintin Morris,TE,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,quintin morris
 00-0036604,Jordan Meredith,G,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jordan meredith
 00-0036613,Jaylen Waddle,WR,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,8,5,49,0,9.9,jaylen waddle
 00-0036617,Asante Samuel Jr.,CB,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,asante samuel
 00-0036621,Nick Bolton,LB,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nick bolton
+00-0036624,Alim McNeill,DT,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,alim mcneill
 00-0036629,Camryn Bynum,SAF,IND,CIN,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,camryn bynum
 00-0036630,Tylan Wallace,WR,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,2,0,0,0,0.0,tylan wallace
 00-0036637,Noah Gray,TE,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,1,1,6,0,1.6,noah gray
 00-0036642,Tedarrell Slaton,DT,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tedarrell slaton
+00-0036643,K.J. Britt,LB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kj britt
 00-0036646,Simi Fehoko,WR,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,3,2,11,0,3.1,simi fehoko
 00-0036648,Nick Niemann,LB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nick niemann
 00-0036658,Isaiah McDuffie,LB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,isaiah mcduffie
@@ -15828,6 +15851,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036695,Naquan Jones,DT,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,naquan jones
 00-0036705,Sam Kamara,DT,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,sam kamara
 00-0036727,Adam Prentice,FB,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,1,3,0,0,0,0,0,0.3,adam prentice
+00-0036754,Brock Wright,TE,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,1,1,3,0,1.3,brock wright
 00-0036813,Christian Elliss,LB,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,christian elliss
 00-0036816,Riley Patterson,K,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,riley patterson
 00-0036842,Kene Nwangwu,RB,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kene nwangwu
@@ -15843,6 +15867,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036900,Ja'Marr Chase,WR,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,5,5,30,1,14.0,jamarr chase
 00-0036901,Eric Stokes,CB,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,eric stokes
 00-0036903,Bobby Brown III,DT,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,bobby brown
+00-0036905,Larry Borom,G,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,larry borom
 00-0036906,Khalil Herbert,RB,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,3,2,12,0,3.2,khalil herbert
 00-0036909,Khyiris Tonga,DT,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,khyiris tonga
 00-0036912,DeVonta Smith,WR,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,7,3,44,0,7.4,devonta smith
@@ -15854,9 +15879,12 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036933,Zaven Collins,LB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zaven collins
 00-0036934,Jaelan Phillips,LB,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jaelan phillips
 00-0036940,Odafe Oweh,LB,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,odafe oweh
+00-0036941,Andre Cisco,SAF,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,andre cisco
 00-0036942,Osa Odighizuwa,DT,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,osa odighizuwa
 00-0036943,Mitchell Fraboni,LS,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,mitchell fraboni
 00-0036962,Tre'von Moehrig,SAF,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,trevon moehrig
+00-0036963,Amon-Ra St. Brown,WR,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,9,5,104,0,15.4,amon ra st brown
+00-0036964,Derrick Barnes,LB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,derrick barnes
 00-0036970,Kyle Pitts,TE,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,6,3,36,0,6.6,kyle pitts
 00-0036971,Trevor Lawrence,QB,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,12,24,141,2,1,4,20,0,0,0,0,0,13.64,trevor lawrence
 00-0036973,Travis Etienne,RB,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,14,55,0,1,1,2,0,6.7,travis etienne
@@ -15869,6 +15897,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0036994,Ernest Jones,LB,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ernest jones
 00-0036995,Baron Browning,LB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,baron browning
 00-0036997,Javonte Williams,RB,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,11,42,0,2,1,7,0,5.9,javonte williams
+00-0036998,Jevon Holland,SAF,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jevon holland
 00-0037005,Tommy Tremble,TE,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,1,-1,0,3,0,0,0,-0.1,tommy tremble
 00-0037051,Elijah Garcia,DE,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,elijah garcia
 00-0037074,Quay Walker,LB,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,quay walker
@@ -15881,6 +15910,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0037120,Tyler Goodson,RB,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,7,21,0,1,1,5,0,3.6,tyler goodson
 00-0037130,Reed Blankenship,SAF,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,reed blankenship
 00-0037132,Britain Covey,WR,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,britain covey
+00-0037138,Josh Sills,G,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,josh sills
 00-0037155,Tony Adams,SAF,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tony adams
 00-0037157,Bam Knight,RB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,bam knight
 00-0037191,Trent McDuffie,CB,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,trent mcduffie
@@ -15892,6 +15922,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0037235,Travon Walker,DE,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,travon walker
 00-0037237,Derek Stingley Jr.,CB,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,derek stingley
 00-0037239,Chris Olave,WR,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,5,3,79,1,16.9,chris olave
+00-0037240,Jameson Williams,WR,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,1,6,0,6,6,94,0,16.0,jameson williams
 00-0037243,Tyler Smith,G,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tyler smith
 00-0037244,Devin Lloyd,LB,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,devin lloyd
 00-0037246,Jalen Pitre,SAF,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jalen pitre
@@ -15902,6 +15933,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0037253,Marcus Jones,CB,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,marcus jones
 00-0037254,Terrel Bernard,LB,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,terrel bernard
 00-0037256,Rachaad White,RB,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,2,1,22,0,3.2,rachaad white
+00-0037259,Micah McFadden,LB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,micah mcfadden
 00-0037261,Khalil Shakir,WR,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,10,7,103,1,23.3,khalil shakir
 00-0037263,Tyler Allgeier,RB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,10,71,1,2,2,4,0,15.5,tyler allgeier
 00-0037268,Zyon McCollum,CB,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zyon mccollum
@@ -15939,11 +15971,13 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0037587,Nate Landman,LB,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nate landman
 00-0037594,Julius Chestnut,RB,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,julius chestnut
 00-0037596,Jack Gibbens,LB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jack gibbens
+00-0037611,Kayvon Thibodeaux,LB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kayvon thibodeaux
 00-0037614,John Metchie III,WR,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,1,0,0,0,0.0,john metchie
 00-0037615,Nakobe Dean,LB,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nakobe dean
 00-0037616,Nick Cross,SAF,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nick cross
 00-0037663,Jermaine Johnson II,DE,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jermaine johnson
 00-0037665,Sam Williams,DE,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,sam williams
+00-0037667,Kerby Joseph,SAF,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kerby joseph
 00-0037692,Brandon Aubrey,K,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brandon aubrey
 00-0037740,Garrett Wilson,WR,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,8,7,126,1,25.6,garrett wilson
 00-0037741,Jahan Dotson,WR,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,7,5,77,0,12.7,jahan dotson
@@ -15965,6 +15999,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0037821,Charles Cross,OT,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,charles cross
 00-0037822,Brian Asamoah II,LB,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brian asamoah
 00-0037834,Brock Purdy,QB,SF,KC,2026,16,REG,2026_16_SF_KC,20,33,206,0,2,2,4,0,0,0,0,0,2.64,brock purdy
+00-0037838,Isaiah Likely,TE,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,11,7,96,1,22.6,isaiah likely
 00-0037839,Cobie Durant,CB,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cobie durant
 00-0037840,Kyren Williams,RB,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,4,14,0,9,6,32,0,10.6,kyren williams
 00-0037841,Quentin Lake,SAF,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,quentin lake
@@ -15975,6 +16010,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0038046,Charlie Kolar,TE,LAC,MIA,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,4,3,44,0,7.4,charlie kolar
 00-0038090,Skyy Moore,WR,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,1,1,10,0,2.0,skyy moore
 00-0038092,Erik Ezukanma,WR,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,erik ezukanma
+00-0038094,Jordan Stout,P,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jordan stout
 00-0038099,Phidarian Mathis,DT,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,phidarian mathis
 00-0038106,Eyioma Uwazurike,DT,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,eyioma uwazurike
 00-0038115,Daniel Bellinger,TE,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,1,1,1,0,-0.9,daniel bellinger
@@ -15982,6 +16018,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0038120,Breece Hall,RB,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,21,65,0,3,2,15,0,8.0,breece hall
 00-0038123,Dane Belton,SAF,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dane belton
 00-0038124,Christian Watson,WR,GB,CHI,2026,16,REG,2026_16_GB_CHI,1,1,9,0,0,0,0,0,8,4,57,0,10.06,christian watson
+00-0038125,Roger McCreary,CB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,roger mccreary
 00-0038127,Logan Hall,DE,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,logan hall
 00-0038128,Malik Willis,QB,MIA,LAC,2026,16,REG,2026_16_LAC_MIA,17,30,233,0,2,0,0,0,0,0,0,0,5.32,malik willis
 00-0038129,Cade Otton,TE,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,2,2,26,0,4.6,cade otton
@@ -15992,6 +16029,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0038359,Xavier Smith,WR,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,1,1,5,0,1.5,xavier smith
 00-0038386,Jalen Carter,DT,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jalen carter
 00-0038387,Colby Wooden,DE,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,colby wooden
+00-0038399,Zaire Barnes,LB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zaire barnes
 00-0038400,Tanner McKee,QB,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,14,26,119,0,0,1,5,0,0,0,0,0,5.26,tanner mckee
 00-0038408,Carrington Valentine,DB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,carrington valentine
 00-0038409,Lew Nichols III,RB,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,1,4,0,0,0,0,0,0.4,lew nichols
@@ -16002,6 +16040,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0038463,Brenton Cox Jr.,DE,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brenton cox
 00-0038476,Tommy DeVito,QB,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,9,13,49,0,0,0,0,0,0,0,0,0,1.96,tommy devito
 00-0038488,Brady Russell,RB,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brady russell
+00-0038496,Xavier Gipson,WR,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,1,1,3,0,1.3,xavier gipson
 00-0038504,Trenton Simpson,LB,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,trenton simpson
 00-0038519,Nikko Remigio,WR,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nikko remigio
 00-0038541,Tyree Wilson,DE,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tyree wilson
@@ -16042,6 +16081,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0038642,D.J. Ivey,CB,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dj ivey
 00-0038643,Brayden Willis,TE,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brayden willis
 00-0038653,Cory Durden,DT,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cory durden
+00-0038660,Trevor Nowaske,LB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,trevor nowaske
 00-0038663,Starling Thomas V,CB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,starling thomas
 00-0038679,Tyrell Shavers,WR,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,1,0,0,0,0.0,tyrell shavers
 00-0038685,Chris Brooks,RB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,chris brooks
@@ -16057,17 +16097,22 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0038791,Thomas Incoom,LB,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,thomas incoom
 00-0038797,Emanuel Wilson,RB,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,24,113,0,2,2,6,0,13.9,emanuel wilson
 00-0038807,Ivan Pace Jr.,LB,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ivan pace
+00-0038820,Christian Izien,SAF,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,christian izien
 00-0038839,Mitchell Tinsley,WR,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,1,1,4,0,1.4,mitchell tinsley
 00-0038840,Brycen Tremayne,WR,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,1,1,4,0,-0.6,brycen tremayne
 00-0038851,Caleb Murphy,LB,LAC,MIA,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,caleb murphy
+00-0038896,Jacob Saylors,RB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,1,3,0,0,0,0,0,0.3,jacob saylors
 00-0038922,Drake Thomas,LB,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,drake thomas
 00-0038932,Darnell Wright,OT,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,darnell wright
 00-0038933,Dalton Kincaid,TE,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,8,7,51,1,18.1,dalton kincaid
 00-0038935,Brenton Strange,TE,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,1,5,0,5,3,40,0,7.5,brenton strange
+00-0038938,Jalin Hyatt,WR,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,2,2,45,0,6.5,jalin hyatt
+00-0038940,Tyler Lacy,DE,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tyler lacy
 00-0038951,Sean Tucker,RB,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,30,125,1,4,3,4,0,21.9,sean tucker
 00-0038976,Marvin Mims Jr.,WR,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,2,2,15,0,3.5,marvin mims
 00-0038982,Chamarri Conner,DB,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,chamarri conner
 00-0038984,Kei'Trel Clark,CB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,keitrel clark
+00-0038986,Nic Jones,CB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nic jones
 00-0038994,Jordan Addison,WR,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,1,-2,0,7,5,24,0,7.2,jordan addison
 00-0038997,Josh Downs,WR,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,3,2,42,0,6.2,josh downs
 00-0039002,Sydney Brown,SAF,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,sydney brown
@@ -16080,6 +16125,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039062,Jonathan Mingo,WR,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,1,0,0,0,0.0,jonathan mingo
 00-0039063,Calijah Kancey,DT,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,calijah kancey
 00-0039064,Zay Flowers,WR,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,10,5,59,0,10.9,zay flowers
+00-0039065,Sam LaPorta,TE,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,4,3,25,0,5.5,sam laporta
 00-0039067,Rashee Rice,WR,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,9,8,56,1,19.6,rashee rice
 00-0039068,Yaya Diaby,LB,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,yaya diaby
 00-0039070,Gervon Dexter Sr.,DT,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,gervon dexter
@@ -16088,7 +16134,9 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039112,Lukas Van Ness,LB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,lukas van ness
 00-0039137,Byron Young,LB,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,byron young
 00-0039138,Kobie Turner,DE,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kobie turner
+00-0039139,Jahmyr Gibbs,RB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,25,94,1,6,4,10,1,24.4,jahmyr gibbs
 00-0039140,Kelee Ringo,CB,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kelee ringo
+00-0039141,Brian Branch,SAF,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brian branch
 00-0039142,Will McDonald IV,DE,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,will mcdonald
 00-0039143,Isaiah Foskey,DE,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,isaiah foskey
 00-0039147,Christian Gonzalez,CB,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,christian gonzalez
@@ -16099,6 +16147,8 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039164,Anthony Richardson,QB,IND,CIN,2026,16,REG,2026_16_CIN_IND,18,33,203,1,4,10,83,1,0,0,0,0,16.42,anthony richardson
 00-0039167,Joey Porter Jr.,CB,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,joey porter
 00-0039169,Devon Witherspoon,CB,SEA,LA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,devon witherspoon
+00-0039172,Jake Bates,K,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jake bates
+00-0039176,Basil Okoye,DT,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,basil okoye
 00-0039229,Charlie Smyth,K,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,charlie smyth
 00-0039234,T.J. Tampa,CB,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tj tampa
 00-0039239,Kalen King,CB,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kalen king
@@ -16110,6 +16160,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039323,Ryan Rehkow,P,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ryan rehkow
 00-0039324,Christian Roland-Wallace,CB,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,christian roland wallace
 00-0039325,Carson Steele,RB,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,carson steele
+00-0039337,Malik Nabers,WR,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,1,2,0,8,3,34,0,6.6,malik nabers
 00-0039338,Brock Bowers,TE,LV,TEN,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,1,1,0,9,9,99,0,19.0,brock bowers
 00-0039340,Laiatu Latu,DE,IND,CIN,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,laiatu latu
 00-0039343,Kamari Lassiter,CB,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kamari lassiter
@@ -16119,6 +16170,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039354,McKinnley Jackson,DT,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,mckinnley jackson
 00-0039357,Decamerion Richardson,CB,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,decamerion richardson
 00-0039359,Cade Stover,TE,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cade stover
+00-0039364,Sione Vaki,RB,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,3,10,0,4,3,17,0,5.7,sione vaki
 00-0039365,Jacob Cowing,WR,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,1,3,0,0,0,0,0,0.3,jacob cowing
 00-0039366,Tarheeb Still,CB,LAC,MIA,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tarheeb still
 00-0039368,Jordan Magee,LB,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jordan magee
@@ -16130,6 +16182,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039376,Spencer Rattler,QB,NO,ARI,2026,16,REG,2026_16_ARI_NO,18,27,293,3,0,1,8,0,0,0,0,0,24.52,spencer rattler
 00-0039380,Chau Smith-Wade,CB,CAR,PIT,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,chau smith wade
 00-0039383,Jaylin Simpson,CB,MIA,LAC,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jaylin simpson
+00-0039384,Tyrone Tracy Jr.,RB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,10,34,0,3,2,14,0,6.8,tyrone tracy
 00-0039390,Marcellas Dial Jr.,DB,MIA,LAC,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,marcellas dial
 00-0039395,Jamal Hill,LB,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jamal hill
 00-0039401,Khristian Boyd,DT,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,khristian boyd
@@ -16185,6 +16238,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039812,Ty'Ron Hopper,LB,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tyron hopper
 00-0039813,Evan Williams,SAF,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,evan williams
 00-0039816,Anthony Gould,WR,IND,CIN,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,7,5,53,0,10.3,anthony gould
+00-0039821,Andru Phillips,DB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,andru phillips
 00-0039823,Elijah Jones,CB,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,elijah jones
 00-0039825,Jaden Hicks,SAF,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jaden hicks
 00-0039826,Jeremiah Trotter Jr.,LB,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jeremiah trotter
@@ -16201,6 +16255,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039858,Cedric Gray,LB,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cedric gray
 00-0039859,Brandon Dorlus,DE,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,brandon dorlus
 00-0039860,Kool-Aid McKinstry,CB,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kool aid mckinstry
+00-0039861,Tyler Nubin,SAF,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,tyler nubin
 00-0039867,Javon Bullard,SAF,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,javon bullard
 00-0039868,Troy Franklin,WR,DEN,BUF,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,3,2,37,0,5.7,troy franklin
 00-0039872,Cole Bishop,SAF,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,cole bishop
@@ -16229,6 +16284,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0039918,Caleb Williams,QB,CHI,GB,2026,16,REG,2026_16_GB_CHI,17,28,120,1,0,5,6,0,0,0,0,0,7.4,caleb williams
 00-0039919,Rome Odunze,WR,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,2,2,16,1,9.6,rome odunze
 00-0039920,Malachi Corley,WR,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,2,1,17,0,2.7,malachi corley
+00-0039923,J.J. McCarthy,QB,NYG,DET,2026,16,REG,2026_16_NYG_DET,16,29,182,1,0,2,5,0,0,0,0,0,11.78,jj mccarthy
 00-0039924,Dallas Turner,LB,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,dallas turner
 00-0039938,David Olajiga,DT,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,david olajiga
 00-0040009,Savion Williams,WR,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,8,6,105,1,22.5,savion williams
@@ -16309,6 +16365,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0040236,Kyle Monangai,RB,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,13,54,0,2,2,9,0,8.3,kyle monangai
 00-0040237,Tez Johnson,WR,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,1,1,-4,0,0.6,tez johnson
 00-0040242,Jacory Croskey-Merritt,RB,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,23,128,1,1,1,14,0,21.2,jacory croskey merritt
+00-0040243,Korie Black,CB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,korie black
 00-0040245,Connor Colby,G,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,connor colby
 00-0040255,Adin Huntington,DE,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,adin huntington
 00-0040259,Gage Larvadain,WR,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,1,1,6,0,1.6,gage larvadain
@@ -16339,6 +16396,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0040507,Zemaiah Vaughn,CB,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,zemaiah vaughn
 00-0040509,Ben Yurosek,TE,MIN,WAS,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ben yurosek
 00-0040522,Xavier Restrepo,WR,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,9,4,30,0,7.0,xavier restrepo
+00-0040530,Ben Sauls,K,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ben sauls
 00-0040534,Ke'Shawn Williams,WR,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,keshawn williams
 00-0040556,Corey Kiner,RB,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,9,24,0,0,0,0,0,2.4,corey kiner
 00-0040560,Sebastian Valdez,DT,SF,KC,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,sebastian valdez
@@ -16371,12 +16429,15 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0040668,Shedeur Sanders,QB,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,23,37,232,1,0,4,14,0,0,0,0,0,14.68,shedeur sanders
 00-0040670,Nohl Williams,CB,KC,SF,2026,16,REG,2026_16_SF_KC,0,0,0,0,0,0,0,0,0,0,0,0,0.0,nohl williams
 00-0040676,Cam Ward,QB,TEN,LV,2026,16,REG,2026_16_TEN_LV,20,35,225,0,1,3,15,0,0,0,0,0,8.5,cam ward
+00-0040677,Abdul Carter,LB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,abdul carter
 00-0040685,Mason Graham,DT,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,mason graham
 00-0040688,Malaki Starks,SAF,BAL,CLE,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,malaki starks
 00-0040689,Anthony Campbell,DT,GB,CHI,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,anthony campbell
+00-0040694,Darius Alexander,DT,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,darius alexander
 00-0040706,Walter Nolen,DT,ARI,NO,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,walter nolen
 00-0040708,Jihaad Campbell,LB,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jihaad campbell
 00-0040710,Deone Walker,DT,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,deone walker
+00-0040715,Cam Skattebo,RB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,5,16,0,2,2,7,0,4.3,cam skattebo
 00-0040716,Craig Woodson,SAF,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,craig woodson
 00-0040719,Bhayshul Tuten,RB,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,15,55,1,0,0,0,0,11.5,bhayshul tuten
 00-0040723,Jack Kiser,LB,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jack kiser
@@ -16394,6 +16455,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0040749,Andrew Mukuba,SAF,PHI,HOU,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,andrew mukuba
 00-0040752,Oluwafemi Oladejo,DE,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,oluwafemi oladejo
 00-0040756,Shemar Stewart,DE,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,shemar stewart
+00-0040761,Ahmed Hassanein,DE,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,ahmed hassanein
 00-0040784,Quinshon Judkins,RB,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,9,36,0,1,1,4,0,5.0,quinshon judkins
 00-0040785,Dohnte Meyers,WR,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,1,3,0,1,1,2,0,1.5,dohnte meyers
 00-0040865,Caleb Downs,SAF,DAL,JAX,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,caleb downs
@@ -16438,6 +16500,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0041037,Denzel Boston,WR,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,6,5,79,1,18.9,denzel boston
 00-0041040,Antonio Williams,WR,WAS,MIN,2026,16,REG,2026_16_WAS_MIN,0,0,0,0,0,0,0,0,6,5,103,1,21.3,antonio williams
 00-0041041,Oscar Delp,TE,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,1,0,0,0,0.0,oscar delp
+00-0041042,Malachi Fields,WR,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,4,1,9,0,1.9,malachi fields
 00-0041043,AJ Haulcy,SAF,IND,CIN,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,aj haulcy
 00-0041044,Zachariah Branch,WR,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,5,4,39,0,7.9,zachariah branch
 00-0041048,Ted Hurst III,WR,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,8,5,51,0,10.1,ted hurst
@@ -16460,8 +16523,10 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0041085,Keyshaun Elliott,LB,CHI,GB,2026,16,REG,2026_16_GB_CHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,keyshaun elliott
 00-0041089,Lorenzo Styles Jr.,SAF,NO,ARI,2026,16,REG,2026_16_ARI_NO,0,0,0,0,0,0,0,0,0,0,0,0,0.0,lorenzo styles
 00-0041094,Bauer Sharp,TE,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,1,1,0,0,1.0,bauer sharp
+00-0041095,Bobby Jamison-Travis,DT,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,bobby jamison travis
 00-0041096,Kaytron Allen,RB,MIA,LAC,2026,16,REG,2026_16_LAC_MIA,0,0,0,0,0,7,25,1,0,0,0,0,8.5,kaytron allen
 00-0041100,Josh Cameron,WR,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,josh cameron
+00-0041102,Jack Kelly,LB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,jack kelly
 00-0041109,Namdi Obiazor,LB,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,namdi obiazor
 00-0041112,Harold Perkins Jr.,LB,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,harold perkins
 00-0041116,Jack Endries,TE,CIN,IND,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,2,2,12,0,3.2,jack endries
@@ -16493,8 +16558,10 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0041401,Robert Spears-Jennings,SAF,PIT,CAR,2026,16,REG,2026_16_CAR_PIT,0,0,0,0,0,0,0,0,0,0,0,0,0.0,robert spears jennings
 00-0041404,Wesley Bailey,LB,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,0,0,0,0,0.0,wesley bailey
 00-0041440,Kayden McDonald,DT,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kayden mcdonald
+00-0041441,Derrick Moore,DE,DET,NYG,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,derrick moore
 00-0041444,Kaleb Elarms-Orr,LB,BUF,DEN,2026,16,REG,2026_16_BUF_DEN,0,0,0,0,0,0,0,0,0,0,0,0,0.0,kaleb elarms orr
 00-0041455,Erick Hunter,LB,NE,NYJ,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,0,0,0,0,0.0,erick hunter
+00-0041462,Colton Hood,CB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,colton hood
 00-0041465,Wade Woodaz,LB,HOU,PHI,2026,16,REG,2026_16_HOU_PHI,0,0,0,0,0,0,0,0,0,0,0,0,0.0,wade woodaz
 00-0041469,Avieon Terrell,CB,ATL,TB,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,avieon terrell
 00-0041471,Emmanuel McNeil-Warren,SAF,CLE,BAL,2026,16,REG,2026_16_CLE_BAL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,emmanuel mcneil warren
@@ -16510,6 +16577,7 @@ player_id,player_name,position,team,opponent_team,season,week,season_type,game_i
 00-0041502,Josiah Trotter,LB,TB,ATL,2026,16,REG,2026_16_TB_ATL,0,0,0,0,0,0,0,0,0,0,0,0,0.0,josiah trotter
 00-0041503,Nate Boerkircher,TE,JAX,DAL,2026,16,REG,2026_16_JAX_DAL,0,0,0,0,0,0,0,0,1,1,14,0,2.4,nate boerkircher
 00-0041508,Keldric Faulk,DE,TEN,LV,2026,16,REG,2026_16_TEN_LV,0,0,0,0,0,0,0,0,0,0,0,0,0.0,keldric faulk
+00-0041509,Arvell Reese,LB,NYG,DET,2026,16,REG,2026_16_NYG_DET,0,0,0,0,0,0,0,0,0,0,0,0,0.0,arvell reese
 00-0041510,Max Klare,TE,LA,SEA,2026,16,REG,2026_16_LA_SEA,0,0,0,0,0,0,0,0,1,0,0,0,0.0,max klare
 00-0041511,Omar Cooper Jr.,WR,NYJ,NE,2026,16,REG,2026_16_NE_NYJ,0,0,0,0,0,0,0,0,4,4,62,1,16.2,omar cooper
 00-0041518,Bryce Boettcher,LB,IND,CIN,2026,16,REG,2026_16_CIN_IND,0,0,0,0,0,0,0,0,0,0,0,0,0.0,bryce boettcher
